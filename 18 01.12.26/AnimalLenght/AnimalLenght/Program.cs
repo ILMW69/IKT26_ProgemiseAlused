@@ -6,7 +6,7 @@
         {
             Console.WriteLine("");
 
-            string[] names = {
+            string[] NAMES = {
                 "koer",
                 "kass",
                 "jänes",
@@ -14,15 +14,15 @@
                 "lendorav",
             };
 
-            int LongestName = names[0].Length;
-            string LongestNameStr = names[0];
+            int LongestName = NAMES[0].Length;
+            string LongestNameStr = NAMES[0];
 
-            for (int i = 0; i < names.Length; i++)
+            for (int i = 0; i < NAMES.Length; i++)
             {
-                if (NameLenght(names[i]) > LongestName)
+                if (NameLenght(NAMES[i]) > LongestName)
                 {
-                    LongestName = NameLenght(names[i]);
-                    LongestNameStr = names[i];
+                    LongestName = NameLenght(NAMES[i]);
+                    LongestNameStr = NAMES[i];
                 }
             }
 

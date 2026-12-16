@@ -22,7 +22,7 @@ namespace FindWord
 
             try
             {
-                using (StreamReader sr = new StreamReader("C:/Users/opilane/source/repos/IKT26_ProgemiseAlused/17 16.12.26/FindWord/FindWord", Encoding.Default))
+                using (StreamReader sr = new StreamReader("C:/Users/opilane/source/repos/IKT26_ProgemiseAlused/17 16.12.26/FindWord/FindWord/lemmad.txt", Encoding.Default))
                 {
                     int lineNumber = 0;
 
